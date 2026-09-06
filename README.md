@@ -42,6 +42,7 @@ The protocol's value comes from its bipartite design: one server can be consumed
 | **Windsurf** | IDE (Codeium) | macOS, Windows, Linux | Free + Pro | Native |
 | **Sourcegraph Cody** | IDE plugin | VS Code, JetBrains, Neovim | Free + Pro | Native |
 | **5ire** | Desktop | macOS, Windows, Linux | Free, OSS | Native |
+| **FLUJO** | Self-hosted web | Browser; Windows, macOS, Linux host | Free, OSS (MIT) | Native |
 | **LibreChat** | Self-hosted web | Browser | Free, OSS | Plugin |
 | **TypingMind** | Hosted web | Browser | Paid | Native |
 | **Claude Code** | CLI | macOS, Windows, Linux | API metered | Native |
@@ -154,6 +155,17 @@ Browser extension that injects MCP tool calls into chat.openai.com, claude.ai, a
 ---
 
 ## Hosted and web clients
+
+### FLUJO
+
+[flujo.com.co](https://flujo.com.co/) · [GitHub](https://github.com/mario-andreschak/FLUJO) · Local-first visual AI agent builder and MCP client.
+
+Connect local or remote MCP servers, inspect their tools, resources, and prompts, and combine them with cloud models or local models via Ollama in visual workflows. Run agents through chat, debug execution step by step, or expose them through OpenAI-compatible and MCP endpoints.
+
+- **Platforms:** Browser UI hosted on Windows, macOS, Linux, or Docker
+- **License/pricing:** MIT; free software, with model-provider costs depending on the models you connect
+- **Best for:** building and debugging private AI agent workflows with multiple models and MCP tools
+- **MCP support:** Native stdio, SSE, and Streamable HTTP connections; configured MCP servers can also be proxied to other clients
 
 ### LibreChat
 
