@@ -72,6 +72,16 @@ A community alternative to Claude Desktop, supporting multiple LLM providers (Cl
 - **License:** AGPL
 - **Best for:** developers who want one client across providers
 
+### Minotauris
+
+[minotauris.app/download](https://www.minotauris.app/download) · Desktop app that acts as an MCP client.
+
+Starts local servers as stdio processes and connects to remote servers over Streamable HTTP, with an access key or browser sign-in. Its client contract for server authors is documented at [minotauris.app/mcp](https://www.minotauris.app/mcp).
+
+- **Platforms:** macOS, Windows
+- **License:** Proprietary
+- **Best for:** connecting local and remote MCP servers to a desktop agent workspace
+
 ---
 
 ## Code editors and IDEs with MCP
