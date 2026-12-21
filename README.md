@@ -61,6 +61,7 @@ The fastest path to working with MCP. Configure servers in `claude_desktop_confi
 - **MCP support:** Native, stable for 12+ months
 - **Best for:** general-purpose chat with tools; non-developers
 - **Limitations:** no extension marketplace; config is JSON-only
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### 5ire
 
